@@ -1,0 +1,11 @@
+[
+    {
+        "name": "Rahul",
+        "age": 21,
+        "Phone": "9876543210",
+        "email": "rahul@gmail.com",
+        "pin": "1234",
+        "accountNo": "aB123!",
+        "balance": 0
+    }
+]
